@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: var(--font-sans-luxury), system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-serif {
+    font-family: var(--font-serif-luxury), Georgia, serif;
+    letter-spacing: 0.015em;
+  }
+}
+
+.font-classic-emblem {
+  font-family: var(--font-display-classic), var(--font-serif-luxury), Georgia, serif;
+  letter-spacing: 0.14em;
+}
+
+.bg-classic-grid {
+  background-color: #120b07;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.14), transparent 60%),
+    radial-gradient(circle at 85% 35%, rgba(180, 110, 45, 0.1), transparent 55%),
+    linear-gradient(to right, rgba(212, 175, 55, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.065) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 64px 64px, 64px 64px;
+  background-position: center top, right center, -1px -1px, -1px -1px;
+}
+
+@keyframes kosanMarquee {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-kosan-marquee {
+  display: flex;
+  width: max-content;
+  animation: kosanMarquee 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-kosan-marquee:hover {
+  animation-play-state: paused;
+}
