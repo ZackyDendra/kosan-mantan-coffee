@@ -28,8 +28,12 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "Kosan Mantan Coffee & Roastery",
-  description: "Warmth in Every Cup — Coffee, Roastery & Hangout Space",
+  title: {
+    default: "Kosan Mantan Coffee — Tangerang",
+    template: "%s | Kosan Mantan Coffee",
+  },
+  description:
+    "Warmth in Every Cup — Company profile Kosan Mantan Coffee di Tangerang. Seduhan kopi hangat, ruang kumpul nyaman, area baca, dan spot santai.",
 };
 
 export default function RootLayout({ children }) {
